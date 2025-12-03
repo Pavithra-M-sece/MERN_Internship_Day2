@@ -1,0 +1,33 @@
+.app { display:flex; align-items:center; justify-content:center; min-height:100vh; padding:20px; }
+.container { width:100%; max-width:600px; background:#fff; border-radius:10px; box-shadow:0 8px 30px rgba(12,15,30,0.08); padding:28px; }
+
+.title { font-size:28px; margin-bottom:18px; letter-spacing:1px; text-align:center; color:#1f2937; }
+
+.add-form { display:flex; gap:8px; margin-bottom:16px; }
+.input { flex:1; padding:10px 12px; border-radius:8px; border:1px solid #e6e9ef; font-size:14px; }
+.btn { padding:10px 14px; border-radius:8px; border:none; background:#374151; color:white; cursor:pointer; }
+.btn:hover { opacity:0.95; }
+
+.controls { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }
+.filters button { margin-right:6px; padding:6px 10px; border-radius:6px; border:1px solid transparent; background:transparent; cursor:pointer; }
+.filters button.active { background:#111827; color:white; border-color:#111827; }
+.clear { background:transparent; border:none; color:#ef4444; cursor:pointer; }
+
+.empty { text-align:center; color:#6b7280; padding:18px 0; }
+
+.todo-list { list-style:none; margin-top:10px; }
+.todo-item { display:flex; align-items:center; gap:10px; padding:10px 8px; border-bottom:1px solid #f1f3f6; }
+.checkbox { display:inline-flex; align-items:center; cursor:pointer; }
+.checkbox input { display:none; }
+.checkmark { width:18px; height:18px; border-radius:4px; border:1px solid #d1d5db; display:inline-block; margin-right:10px; position:relative; }
+.checkbox.checked .checkmark { background:#10b981; border-color:#10b981; }
+.text { flex:1; font-size:15px; color:#111827; }
+.text.done { text-decoration:line-through; color:#6b7280; opacity:0.9; }
+
+.actions { display:flex; gap:8px; }
+.small { padding:6px 8px; border-radius:6px; border:1px solid #e6e9ef; background:transparent; cursor:pointer; font-size:13px; }
+.small.danger { border-color:#fee2e2; color:#ef4444; }
+
+.footer { margin-top:14px; color:#6b7280; font-size:13px; text-align:right; }
+
+.edit-input { flex:1; padding:8px 10px; border-radius:6px; border:1px solid #d1d5db; }

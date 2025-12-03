@@ -1,0 +1,9 @@
+/* base resets */
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+html,body,#root { 
+    height: 100%;
+     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f7f7fb; }
